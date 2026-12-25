@@ -1,12 +1,66 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Synapse Folio Template</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mallika Ponnapula | CSE student</title>
+<style>
+:root{color-scheme:light;--bg:#f5faf4;--ink:#152614;--soft:#1e441e;--line:#cfe3cc;--accent:#2a7221}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#152614;--ink:#f1f8ef;--soft:#c3d9bf;--line:#2a7221;--accent:#31cb00}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.65 "Segoe UI",system-ui,sans-serif}
+main,header{max-width:46rem;margin:auto;padding:0 1.25rem}
+header{padding-top:4rem;padding-bottom:2rem}
+h1{font:700 clamp(2.4rem,9vw,4rem)/1.05 Georgia,serif;margin:0 0 .75rem}
+h2{font:700 1.5rem Georgia,serif;margin:0 0 .75rem}
+h3{margin:1.5rem 0 .25rem}
+section{border-top:1px solid var(--line);padding:2rem 0}
+a{color:var(--accent);margin-right:1rem}
+.soft{color:var(--soft)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Mallika Ponnapula</h1>
+  <p>Second-year B.Tech student in Computer Science and Engineering</p>
+  <p><a href="https://github.com/mallikaitc009-beep">GitHub</a><a href="#projects">See my projects</a></p>
+</header>
+<main>
+  <section>
+    <h2>About me</h2>
+    <p>I&rsquo;m a Computer Science student with a foundation in C and Python. I enjoy learning new technologies and using them to solve real problems.</p>
+    <p>I&rsquo;m exploring cloud computing and looking for an internship where I can learn and contribute.</p>
+  </section>
+  <section>
+    <h2>Skills</h2>
+    <p>C, Python, React.js, TypeScript, Tailwind CSS, Supabase</p>
+  </section>
+  <section id="projects">
+    <h2>Projects</h2>
+    <h3>B.Tech Skills &amp; Career Hub</h3>
+    <p>A web platform that helps B.Tech students explore skills and plan their careers.</p>
+    <p class="soft">React.js, TypeScript, Tailwind CSS, Supabase, NVIDIA AI API, Render</p>
+    <h3>Face mask detection</h3>
+    <p>A prototype for checking mask use with a camera. I&rsquo;m preparing a real image dataset with Roboflow.</p>
+    <p><a href="https://mask-eb4d.vercel.app">Open the app</a></p>
+    <h3>City-wide ANPR</h3>
+    <p>A number plate recognition dashboard prototype. It currently uses simulated data.</p>
+    <p class="soft">React, TypeScript, Vite</p>
+  </section>
+  <section>
+    <h2>Certifications</h2>
+    <ul>
+      <li>Responsive Web Design, freeCodeCamp (2025)</li>
+      <li>Static Web Design, NXTWave (2025)</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Achievements</h2>
+    <ul>
+      <li>Smart India Hackathon, participation certificate</li>
+      <li>Engineer&rsquo;s Day, consolation prize</li>
+    </ul>
+  </section>
+</main>
+</body>
 </html>
